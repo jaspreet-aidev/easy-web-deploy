@@ -1,0 +1,6 @@
+{
+  "name": "Autonomous AI Deployment Engine",
+  "description": "Autonomous Node.js and Express backend pipeline that analyzes uploaded frontend archives with Gemini, auto-heals build failures, and deploys directly to Cloudflare Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
